@@ -1,0 +1,62 @@
+body {
+      background-color: bisque;
+      display: flex;
+      flex-direction: column; /* stack vertically */
+      justify-content: flex-start;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px;
+    }
+
+    /* Search form box */
+    #form {
+      padding: 15px 20px;
+      border-radius: 15px;
+      margin-bottom: 30px; /* spacing between form and card */
+    }
+
+    #form input {
+      padding: 8px;
+      border-radius: 6px;
+      margin-right: 10px;
+    }
+
+    #form button {
+      padding: 8px 12px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    /* Profile card */
+    #form {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+    }
+
+    #form img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      margin: 10px 0 5px 0;
+    }
+
+    p {
+      margin: 5px 0;
+    }
+
+    a {
+      margin-top: 10px;
+      color: purple;
+      text-decoration: none;
+    }

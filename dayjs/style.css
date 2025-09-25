@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f9f9f9;
+    font-family: 'Comic Neue', cursive;
+}
+.frame {
+    width: 90vw;
+    height: 90vh;
+    border: 5px solid black;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: white;
+}
+.time{
+    font-size: 4rem;
+    font-weight: 700;
+}
+.timezone {
+    font-size: 1.2rem;
+    color: gray;
+}
+
+.date {
+    font-size: 1.2rem;
+}
